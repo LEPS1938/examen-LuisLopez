@@ -7,3 +7,9 @@ if __name__ == "__main__":
 
     calculadora.leer_datos("triángulo")
     calculadora.mostrar_resultado("triángulo")
+
+    calculadora.leer_datos("circulo")
+    calculadora.mostrar_resultado("circulo")
+
+
+
